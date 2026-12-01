@@ -4,7 +4,7 @@
 #include <unistd.h>
 
 int main(void) {
-    for (int i = 1; i <= 10; i++) {
+    for (int i = 1; i <= 30; i++) {
         char *buf = malloc(10 * 1024 * 1024);   /* 10 MB */
         memset(buf, 'x', 10 * 1024 * 1024);     /* stvarno ga koristimo */
         FILE *f = fopen("/etc/passwd", "r");    /* otvaramo, a nikad ne zatvaramo */
