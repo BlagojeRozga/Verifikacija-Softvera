@@ -1,0 +1,11 @@
+# izvrsni fajlovi nastali prevodjenjem primera
+*.out
+*.exe
+curenje
+server
+hello
+hello-static
+aplikacija
+dijagnoza*.txt
+access.log
+target/
