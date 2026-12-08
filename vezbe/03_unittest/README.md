@@ -14,7 +14,8 @@ Rezultat: linije 37.50% od 56, grane izvršene 80% od 30, uzete bar jednom 33.33
 ## Java: JUnit + JaCoCo (Game of Life iz materijala, Gradle)
 
     cd gol
-    gradle test jacocoTestReport
+    mvn test                        # (ili: gradle test jacocoTestReport)
+    # Maven: target/surefire-reports/ i target/site/jacoco/index.html
     # testovi:     build/reports/tests/test/index.html
     # pokrivenost: build/jacocoHtml/index.html
 
