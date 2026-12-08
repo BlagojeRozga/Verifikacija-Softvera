@@ -10,3 +10,8 @@ dijagnoza*.txt
 access.log
 target/
 seminarski/**/rezultati/
+build/
+.gradle/
+*.gcno
+*.gcda
+*.gcov
