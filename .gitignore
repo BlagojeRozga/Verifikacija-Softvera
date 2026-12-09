@@ -22,3 +22,8 @@ fuzz_me
 *.out
 massif.data
 callgrind.data*
+
+# KLEE
+klee-out-*/
+klee-last
+*.bc
