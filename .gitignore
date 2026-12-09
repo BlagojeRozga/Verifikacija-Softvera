@@ -15,3 +15,7 @@ build/
 *.gcno
 *.gcda
 *.gcov
+.cifuzz-corpus/
+crash-*
+corpus/
+fuzz_me
