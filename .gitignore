@@ -19,3 +19,6 @@ build/
 crash-*
 corpus/
 fuzz_me
+*.out
+massif.data
+callgrind.data*
