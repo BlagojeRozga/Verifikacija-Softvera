@@ -1,0 +1,4 @@
+Zapisa: 18761, krugova: 10 (najbolji krug)
+A  CSVPrinter.printRecord           77 ms
+B  CSVFormat.printRecord            51 ms
+A/B = 1.49x, izlaz identican: true

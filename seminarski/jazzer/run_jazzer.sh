@@ -7,22 +7,23 @@
 #  3) fuzz rezim: svaki fuzz test radi zadati broj sekundi (JAZZER_FUZZ=1)
 #  4) logovi, pronadjeni ulazi (crash-*) i sazetak idu u rezultati/
 #
-# Upotreba:  ./run_jazzer.sh [putanja_do_commons-csv] [sekundi_po_testu]
-# Primer:    ./run_jazzer.sh ~/commons-csv 60
+# Upotreba:  ./run_jazzer.sh [putanja_do_commons-csv (podrazumevano ../commons-csv)] [sekundi_po_testu]
+# Primer:    ./run_jazzer.sh ../commons-csv 60
 #
 set -euo pipefail
 
 readonly OCEKIVANI_COMMIT="e14ef86d34211f9d1b9b6040c5f6dbafc93ba907"
-readonly PROJEKAT="${1:-$HOME/commons-csv}"
 readonly SEKUNDI="${2:-60}"
 readonly DIR="$(cd "$(dirname "$0")" && pwd)"
+# podrazumevano: git submodul commons-csv u korenu repozitorijuma
+readonly PROJEKAT="${1:-$(cd "$DIR/.." && pwd)/commons-csv}"
 readonly IZLAZ="$DIR/rezultati"
 readonly TESTOVI=(parserNePucaNaProizvoljnomUlazu zapisPaCitanjeDajeIsto zapisPaCitanjeSaProizvoljnimFormatom)
 
 greska() { echo "GRESKA: $*" >&2; exit 1; }
 
 command -v mvn >/dev/null || greska "mvn nije instaliran"
-[[ -d "$PROJEKAT/.git" ]] || greska "$PROJEKAT nije git repozitorijum"
+git -C "$PROJEKAT" rev-parse --git-dir >/dev/null 2>&1 || greska "$PROJEKAT nije git repozitorijum (git submodule update --init?)"
 commit="$(git -C "$PROJEKAT" rev-parse HEAD)"
 [[ "$commit" == "$OCEKIVANI_COMMIT" ]] || greska "pogresan commit $commit"
 [[ "$SEKUNDI" =~ ^[0-9]+$ ]] || greska "broj sekundi mora biti ceo broj"

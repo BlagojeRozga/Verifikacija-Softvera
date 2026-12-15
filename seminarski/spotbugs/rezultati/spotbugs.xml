@@ -1,0 +1,350 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<BugCollection version="4.9.3" sequence="0" timestamp="1797324884093" analysisTimestamp="1797324911436" release="">
+  <Project projectName="">
+    <Jar>/home/user/Verifikacija-Softvera/seminarski/commons-csv/target/classes</Jar>
+    <AuxClasspathEntry>/root/.m2/repository/org/junit/jupiter/junit-jupiter/5.13.1/junit-jupiter-5.13.1.jar</AuxClasspathEntry>
+    <AuxClasspathEntry>/root/.m2/repository/org/junit/jupiter/junit-jupiter-api/5.13.1/junit-jupiter-api-5.13.1.jar</AuxClasspathEntry>
+    <AuxClasspathEntry>/root/.m2/repository/org/opentest4j/opentest4j/1.3.0/opentest4j-1.3.0.jar</AuxClasspathEntry>
+    <AuxClasspathEntry>/root/.m2/repository/org/junit/platform/junit-platform-commons/1.13.1/junit-platform-commons-1.13.1.jar</AuxClasspathEntry>
+    <AuxClasspathEntry>/root/.m2/repository/org/apiguardian/apiguardian-api/1.1.2/apiguardian-api-1.1.2.jar</AuxClasspathEntry>
+    <AuxClasspathEntry>/root/.m2/repository/org/junit/jupiter/junit-jupiter-params/5.13.1/junit-jupiter-params-5.13.1.jar</AuxClasspathEntry>
+    <AuxClasspathEntry>/root/.m2/repository/org/junit/jupiter/junit-jupiter-engine/5.13.1/junit-jupiter-engine-5.13.1.jar</AuxClasspathEntry>
+    <AuxClasspathEntry>/root/.m2/repository/org/junit/platform/junit-platform-engine/1.13.1/junit-platform-engine-1.13.1.jar</AuxClasspathEntry>
+    <AuxClasspathEntry>/root/.m2/repository/org/mockito/mockito-core/4.11.0/mockito-core-4.11.0.jar</AuxClasspathEntry>
+    <AuxClasspathEntry>/root/.m2/repository/net/bytebuddy/byte-buddy/1.12.19/byte-buddy-1.12.19.jar</AuxClasspathEntry>
+    <AuxClasspathEntry>/root/.m2/repository/net/bytebuddy/byte-buddy-agent/1.12.19/byte-buddy-agent-1.12.19.jar</AuxClasspathEntry>
+    <AuxClasspathEntry>/root/.m2/repository/org/objenesis/objenesis/3.3/objenesis-3.3.jar</AuxClasspathEntry>
+    <AuxClasspathEntry>/root/.m2/repository/commons-io/commons-io/2.20.0/commons-io-2.20.0.jar</AuxClasspathEntry>
+    <AuxClasspathEntry>/root/.m2/repository/commons-codec/commons-codec/1.19.0/commons-codec-1.19.0.jar</AuxClasspathEntry>
+    <AuxClasspathEntry>/root/.m2/repository/org/apache/commons/commons-lang3/3.18.0/commons-lang3-3.18.0.jar</AuxClasspathEntry>
+    <AuxClasspathEntry>/root/.m2/repository/com/h2database/h2/2.2.224/h2-2.2.224.jar</AuxClasspathEntry>
+    <AuxClasspathEntry>/root/.m2/repository/org/openjdk/jmh/jmh-core/1.37/jmh-core-1.37.jar</AuxClasspathEntry>
+    <AuxClasspathEntry>/root/.m2/repository/net/sf/jopt-simple/jopt-simple/5.0.4/jopt-simple-5.0.4.jar</AuxClasspathEntry>
+    <AuxClasspathEntry>/root/.m2/repository/org/apache/commons/commons-math3/3.6.1/commons-math3-3.6.1.jar</AuxClasspathEntry>
+    <AuxClasspathEntry>/root/.m2/repository/com/github/spotbugs/spotbugs-annotations/4.9.3/spotbugs-annotations-4.9.3.jar</AuxClasspathEntry>
+    <AuxClasspathEntry>/root/.m2/repository/com/google/code/findbugs/jsr305/3.0.2/jsr305-3.0.2.jar</AuxClasspathEntry>
+  </Project>
+  <BugInstance type="PZLA_PREFER_ZERO_LENGTH_ARRAYS" priority="3" rank="20" abbrev="PZLA" category="STYLE" instanceHash="abf6796b055666a338918e06ef50fc53" instanceOccurrenceNum="0" instanceOccurrenceMax="0">
+    <ShortMessage>Consider returning a zero length array rather than null</ShortMessage>
+    <LongMessage>Should org.apache.commons.csv.CSVFormat.getHeader() return a zero length array rather than null?</LongMessage>
+    <Class classname="org.apache.commons.csv.CSVFormat" primary="true">
+      <SourceLine classname="org.apache.commons.csv.CSVFormat" start="182" end="3196" sourcefile="CSVFormat.java" sourcepath="org/apache/commons/csv/CSVFormat.java">
+        <Message>At CSVFormat.java:[lines 182-3196]</Message>
+      </SourceLine>
+      <Message>In class org.apache.commons.csv.CSVFormat</Message>
+    </Class>
+    <Method classname="org.apache.commons.csv.CSVFormat" name="getHeader" signature="()[Ljava/lang/String;" isStatic="false" primary="true">
+      <SourceLine classname="org.apache.commons.csv.CSVFormat" start="1855" end="1855" startBytecode="0" endBytecode="76" sourcefile="CSVFormat.java" sourcepath="org/apache/commons/csv/CSVFormat.java"/>
+      <Message>In method org.apache.commons.csv.CSVFormat.getHeader()</Message>
+    </Method>
+    <SourceLine classname="org.apache.commons.csv.CSVFormat" primary="true" start="1855" end="1855" startBytecode="21" endBytecode="21" sourcefile="CSVFormat.java" sourcepath="org/apache/commons/csv/CSVFormat.java">
+      <Message>At CSVFormat.java:[line 1855]</Message>
+    </SourceLine>
+  </BugInstance>
+  <BugInstance type="PZLA_PREFER_ZERO_LENGTH_ARRAYS" priority="3" rank="20" abbrev="PZLA" category="STYLE" instanceHash="e8b5925c0d600e7c5cc3c9a1fc61aa62" instanceOccurrenceNum="0" instanceOccurrenceMax="0">
+    <ShortMessage>Consider returning a zero length array rather than null</ShortMessage>
+    <LongMessage>Should org.apache.commons.csv.CSVFormat.getHeaderComments() return a zero length array rather than null?</LongMessage>
+    <Class classname="org.apache.commons.csv.CSVFormat" primary="true">
+      <SourceLine classname="org.apache.commons.csv.CSVFormat" start="182" end="3196" sourcefile="CSVFormat.java" sourcepath="org/apache/commons/csv/CSVFormat.java">
+        <Message>At CSVFormat.java:[lines 182-3196]</Message>
+      </SourceLine>
+      <Message>In class org.apache.commons.csv.CSVFormat</Message>
+    </Class>
+    <Method classname="org.apache.commons.csv.CSVFormat" name="getHeaderComments" signature="()[Ljava/lang/String;" isStatic="false" primary="true">
+      <SourceLine classname="org.apache.commons.csv.CSVFormat" start="1892" end="1892" startBytecode="0" endBytecode="76" sourcefile="CSVFormat.java" sourcepath="org/apache/commons/csv/CSVFormat.java"/>
+      <Message>In method org.apache.commons.csv.CSVFormat.getHeaderComments()</Message>
+    </Method>
+    <SourceLine classname="org.apache.commons.csv.CSVFormat" primary="true" start="1892" end="1892" startBytecode="21" endBytecode="21" sourcefile="CSVFormat.java" sourcepath="org/apache/commons/csv/CSVFormat.java">
+      <Message>At CSVFormat.java:[line 1892]</Message>
+    </SourceLine>
+  </BugInstance>
+  <BugInstance type="PZLA_PREFER_ZERO_LENGTH_ARRAYS" priority="3" rank="20" abbrev="PZLA" category="STYLE" instanceHash="9d84d59bb3cc17132aa1523c4970e5fe" instanceOccurrenceNum="0" instanceOccurrenceMax="0">
+    <ShortMessage>Consider returning a zero length array rather than null</ShortMessage>
+    <LongMessage>Should org.apache.commons.csv.CSVFormat.toStringArray(Object[]) return a zero length array rather than null?</LongMessage>
+    <Class classname="org.apache.commons.csv.CSVFormat" primary="true">
+      <SourceLine classname="org.apache.commons.csv.CSVFormat" start="182" end="3196" sourcefile="CSVFormat.java" sourcepath="org/apache/commons/csv/CSVFormat.java">
+        <Message>At CSVFormat.java:[lines 182-3196]</Message>
+      </SourceLine>
+      <Message>In class org.apache.commons.csv.CSVFormat</Message>
+    </Class>
+    <Method classname="org.apache.commons.csv.CSVFormat" name="toStringArray" signature="([Ljava/lang/Object;)[Ljava/lang/String;" isStatic="true" primary="true">
+      <SourceLine classname="org.apache.commons.csv.CSVFormat" start="1512" end="1517" startBytecode="0" endBytecode="100" sourcefile="CSVFormat.java" sourcepath="org/apache/commons/csv/CSVFormat.java"/>
+      <Message>In method org.apache.commons.csv.CSVFormat.toStringArray(Object[])</Message>
+    </Method>
+    <SourceLine classname="org.apache.commons.csv.CSVFormat" primary="true" start="1513" end="1513" startBytecode="5" endBytecode="5" sourcefile="CSVFormat.java" sourcepath="org/apache/commons/csv/CSVFormat.java">
+      <Message>At CSVFormat.java:[line 1513]</Message>
+    </SourceLine>
+  </BugInstance>
+  <BugInstance type="EI_EXPOSE_REP" priority="2" rank="18" abbrev="EI" category="MALICIOUS_CODE" instanceHash="a33575a0be71aad96922e4b9cc48b040" instanceOccurrenceNum="0" instanceOccurrenceMax="0" cweid="374">
+    <ShortMessage>May expose internal representation by returning reference to mutable object</ShortMessage>
+    <LongMessage>org.apache.commons.csv.CSVFormat$Predefined.getFormat() may expose internal representation by returning CSVFormat$Predefined.format</LongMessage>
+    <Class classname="org.apache.commons.csv.CSVFormat$Predefined" primary="true">
+      <SourceLine classname="org.apache.commons.csv.CSVFormat$Predefined" start="905" end="1008" sourcefile="CSVFormat.java" sourcepath="org/apache/commons/csv/CSVFormat.java">
+        <Message>At CSVFormat.java:[lines 905-1008]</Message>
+      </SourceLine>
+      <Message>In class org.apache.commons.csv.CSVFormat$Predefined</Message>
+    </Class>
+    <Method classname="org.apache.commons.csv.CSVFormat$Predefined" name="getFormat" signature="()Lorg/apache/commons/csv/CSVFormat;" isStatic="false" primary="true">
+      <SourceLine classname="org.apache.commons.csv.CSVFormat$Predefined" start="1008" end="1008" startBytecode="0" endBytecode="46" sourcefile="CSVFormat.java" sourcepath="org/apache/commons/csv/CSVFormat.java"/>
+      <Message>In method org.apache.commons.csv.CSVFormat$Predefined.getFormat()</Message>
+    </Method>
+    <Field classname="org.apache.commons.csv.CSVFormat$Predefined" name="format" signature="Lorg/apache/commons/csv/CSVFormat;" isStatic="false" primary="true">
+      <SourceLine classname="org.apache.commons.csv.CSVFormat$Predefined" sourcefile="CSVFormat.java" sourcepath="org/apache/commons/csv/CSVFormat.java">
+        <Message>In CSVFormat.java</Message>
+      </SourceLine>
+      <Message>Field org.apache.commons.csv.CSVFormat$Predefined.format</Message>
+    </Field>
+    <SourceLine classname="org.apache.commons.csv.CSVFormat$Predefined" primary="true" start="1008" end="1008" startBytecode="4" endBytecode="4" sourcefile="CSVFormat.java" sourcepath="org/apache/commons/csv/CSVFormat.java">
+      <Message>At CSVFormat.java:[line 1008]</Message>
+    </SourceLine>
+  </BugInstance>
+  <BugInstance type="EI_EXPOSE_REP" priority="2" rank="18" abbrev="EI" category="MALICIOUS_CODE" instanceHash="ffe63d20a4a886fe7005e1ca71da3694" instanceOccurrenceNum="0" instanceOccurrenceMax="0" cweid="374">
+    <ShortMessage>May expose internal representation by returning reference to mutable object</ShortMessage>
+    <LongMessage>org.apache.commons.csv.CSVParser.iterator() may expose internal representation by returning CSVParser.csvRecordIterator</LongMessage>
+    <Class classname="org.apache.commons.csv.CSVParser" primary="true">
+      <SourceLine classname="org.apache.commons.csv.CSVParser" start="147" end="944" sourcefile="CSVParser.java" sourcepath="org/apache/commons/csv/CSVParser.java">
+        <Message>At CSVParser.java:[lines 147-944]</Message>
+      </SourceLine>
+      <Message>In class org.apache.commons.csv.CSVParser</Message>
+    </Class>
+    <Method classname="org.apache.commons.csv.CSVParser" name="iterator" signature="()Ljava/util/Iterator;" isStatic="false" primary="true">
+      <SourceLine classname="org.apache.commons.csv.CSVParser" start="874" end="874" startBytecode="0" endBytecode="46" sourcefile="CSVParser.java" sourcepath="org/apache/commons/csv/CSVParser.java"/>
+      <Message>In method org.apache.commons.csv.CSVParser.iterator()</Message>
+    </Method>
+    <Field classname="org.apache.commons.csv.CSVParser" name="csvRecordIterator" signature="Lorg/apache/commons/csv/CSVParser$CSVRecordIterator;" isStatic="false" primary="true">
+      <SourceLine classname="org.apache.commons.csv.CSVParser" sourcefile="CSVParser.java" sourcepath="org/apache/commons/csv/CSVParser.java">
+        <Message>In CSVParser.java</Message>
+      </SourceLine>
+      <Message>Field org.apache.commons.csv.CSVParser.csvRecordIterator</Message>
+    </Field>
+    <SourceLine classname="org.apache.commons.csv.CSVParser" primary="true" start="874" end="874" startBytecode="4" endBytecode="4" sourcefile="CSVParser.java" sourcepath="org/apache/commons/csv/CSVParser.java">
+      <Message>At CSVParser.java:[line 874]</Message>
+    </SourceLine>
+  </BugInstance>
+  <BugInstance type="SF_SWITCH_FALLTHROUGH" priority="2" rank="17" abbrev="SF" category="STYLE" instanceHash="798af499442148bc7789cd501a1c3972" instanceOccurrenceNum="0" instanceOccurrenceMax="0" cweid="484">
+    <ShortMessage>Switch statement found where one case falls through to the next case</ShortMessage>
+    <LongMessage>Switch statement found in org.apache.commons.csv.CSVPrinter.printComment(String) where one case falls through to the next case</LongMessage>
+    <Class classname="org.apache.commons.csv.CSVPrinter" primary="true">
+      <SourceLine classname="org.apache.commons.csv.CSVPrinter" start="90" end="581" sourcefile="CSVPrinter.java" sourcepath="org/apache/commons/csv/CSVPrinter.java">
+        <Message>At CSVPrinter.java:[lines 90-581]</Message>
+      </SourceLine>
+      <Message>In class org.apache.commons.csv.CSVPrinter</Message>
+    </Class>
+    <Method classname="org.apache.commons.csv.CSVPrinter" name="printComment" signature="(Ljava/lang/String;)V" isStatic="false" primary="true">
+      <SourceLine classname="org.apache.commons.csv.CSVPrinter" start="233" end="265" startBytecode="0" endBytecode="447" sourcefile="CSVPrinter.java" sourcepath="org/apache/commons/csv/CSVPrinter.java"/>
+      <Message>In method org.apache.commons.csv.CSVPrinter.printComment(String)</Message>
+    </Method>
+    <SourceLine classname="org.apache.commons.csv.CSVPrinter" primary="true" start="248" end="252" startBytecode="138" endBytecode="141" sourcefile="CSVPrinter.java" sourcepath="org/apache/commons/csv/CSVPrinter.java">
+      <Message>At CSVPrinter.java:[lines 248-252]</Message>
+    </SourceLine>
+  </BugInstance>
+  <BugInstance type="EI_EXPOSE_REP" priority="2" rank="18" abbrev="EI" category="MALICIOUS_CODE" instanceHash="71cbb911799f5e13bef80a4ff828d727" instanceOccurrenceNum="0" instanceOccurrenceMax="0" cweid="374">
+    <ShortMessage>May expose internal representation by returning reference to mutable object</ShortMessage>
+    <LongMessage>org.apache.commons.csv.CSVRecord.getParser() may expose internal representation by returning CSVRecord.parser</LongMessage>
+    <Class classname="org.apache.commons.csv.CSVRecord" primary="true">
+      <SourceLine classname="org.apache.commons.csv.CSVRecord" start="71" end="367" sourcefile="CSVRecord.java" sourcepath="org/apache/commons/csv/CSVRecord.java">
+        <Message>At CSVRecord.java:[lines 71-367]</Message>
+      </SourceLine>
+      <Message>In class org.apache.commons.csv.CSVRecord</Message>
+    </Class>
+    <Method classname="org.apache.commons.csv.CSVRecord" name="getParser" signature="()Lorg/apache/commons/csv/CSVParser;" isStatic="false" primary="true">
+      <SourceLine classname="org.apache.commons.csv.CSVRecord" start="193" end="193" startBytecode="0" endBytecode="46" sourcefile="CSVRecord.java" sourcepath="org/apache/commons/csv/CSVRecord.java"/>
+      <Message>In method org.apache.commons.csv.CSVRecord.getParser()</Message>
+    </Method>
+    <Field classname="org.apache.commons.csv.CSVRecord" name="parser" signature="Lorg/apache/commons/csv/CSVParser;" isStatic="false" primary="true">
+      <SourceLine classname="org.apache.commons.csv.CSVRecord" sourcefile="CSVRecord.java" sourcepath="org/apache/commons/csv/CSVRecord.java">
+        <Message>In CSVRecord.java</Message>
+      </SourceLine>
+      <Message>Field org.apache.commons.csv.CSVRecord.parser</Message>
+    </Field>
+    <SourceLine classname="org.apache.commons.csv.CSVRecord" primary="true" start="193" end="193" startBytecode="4" endBytecode="4" sourcefile="CSVRecord.java" sourcepath="org/apache/commons/csv/CSVRecord.java">
+      <Message>At CSVRecord.java:[line 193]</Message>
+    </SourceLine>
+  </BugInstance>
+  <BugInstance type="EI_EXPOSE_REP" priority="2" rank="18" abbrev="EI" category="MALICIOUS_CODE" instanceHash="69544050f6afdf1483e39338434ad4f5" instanceOccurrenceNum="0" instanceOccurrenceMax="0" cweid="374">
+    <ShortMessage>May expose internal representation by returning reference to mutable object</ShortMessage>
+    <LongMessage>org.apache.commons.csv.CSVRecord.values() may expose internal representation by returning CSVRecord.values</LongMessage>
+    <Class classname="org.apache.commons.csv.CSVRecord" primary="true">
+      <SourceLine classname="org.apache.commons.csv.CSVRecord" start="71" end="367" sourcefile="CSVRecord.java" sourcepath="org/apache/commons/csv/CSVRecord.java">
+        <Message>At CSVRecord.java:[lines 71-367]</Message>
+      </SourceLine>
+      <Message>In class org.apache.commons.csv.CSVRecord</Message>
+    </Class>
+    <Method classname="org.apache.commons.csv.CSVRecord" name="values" signature="()[Ljava/lang/String;" isStatic="false" primary="true">
+      <SourceLine classname="org.apache.commons.csv.CSVRecord" start="367" end="367" startBytecode="0" endBytecode="46" sourcefile="CSVRecord.java" sourcepath="org/apache/commons/csv/CSVRecord.java"/>
+      <Message>In method org.apache.commons.csv.CSVRecord.values()</Message>
+    </Method>
+    <Field classname="org.apache.commons.csv.CSVRecord" name="values" signature="[Ljava/lang/String;" isStatic="false" primary="true">
+      <SourceLine classname="org.apache.commons.csv.CSVRecord" sourcefile="CSVRecord.java" sourcepath="org/apache/commons/csv/CSVRecord.java">
+        <Message>In CSVRecord.java</Message>
+      </SourceLine>
+      <Message>Field org.apache.commons.csv.CSVRecord.values</Message>
+    </Field>
+    <SourceLine classname="org.apache.commons.csv.CSVRecord" primary="true" start="367" end="367" startBytecode="4" endBytecode="4" sourcefile="CSVRecord.java" sourcepath="org/apache/commons/csv/CSVRecord.java">
+      <Message>At CSVRecord.java:[line 367]</Message>
+    </SourceLine>
+  </BugInstance>
+  <BugInstance type="SE_TRANSIENT_FIELD_NOT_RESTORED" priority="3" rank="19" abbrev="Se" category="BAD_PRACTICE" instanceHash="c809c81386c437fdaa12298532092934" instanceOccurrenceNum="0" instanceOccurrenceMax="0">
+    <ShortMessage>Transient field that isn&apos;t set by deserialization.</ShortMessage>
+    <LongMessage>The field org.apache.commons.csv.CSVRecord.parser is transient but isn&apos;t set by deserialization</LongMessage>
+    <Class classname="org.apache.commons.csv.CSVRecord" primary="true">
+      <SourceLine classname="org.apache.commons.csv.CSVRecord" start="71" end="367" sourcefile="CSVRecord.java" sourcepath="org/apache/commons/csv/CSVRecord.java">
+        <Message>At CSVRecord.java:[lines 71-367]</Message>
+      </SourceLine>
+      <Message>In class org.apache.commons.csv.CSVRecord</Message>
+    </Class>
+    <Field classname="org.apache.commons.csv.CSVRecord" name="parser" signature="Lorg/apache/commons/csv/CSVParser;" isStatic="false" primary="true">
+      <SourceLine classname="org.apache.commons.csv.CSVRecord" sourcefile="CSVRecord.java" sourcepath="org/apache/commons/csv/CSVRecord.java">
+        <Message>In CSVRecord.java</Message>
+      </SourceLine>
+      <Message>Field org.apache.commons.csv.CSVRecord.parser</Message>
+    </Field>
+    <SourceLine classname="org.apache.commons.csv.CSVRecord" sourcefile="CSVRecord.java" sourcepath="org/apache/commons/csv/CSVRecord.java" synthetic="true">
+      <Message>In CSVRecord.java</Message>
+    </SourceLine>
+  </BugInstance>
+  <BugCategory category="BAD_PRACTICE">
+    <Description>Bad practice</Description>
+  </BugCategory>
+  <BugCategory category="MALICIOUS_CODE">
+    <Description>Malicious code vulnerability</Description>
+  </BugCategory>
+  <BugCategory category="STYLE">
+    <Description>Dodgy code</Description>
+  </BugCategory>
+  <BugPattern type="PZLA_PREFER_ZERO_LENGTH_ARRAYS" abbrev="PZLA" category="STYLE">
+    <ShortDescription>Consider returning a zero length array rather than null</ShortDescription>
+    <Details><![CDATA[
+
+<p> It is often a better design to
+return a length zero array rather than a null reference to indicate that there
+are no results (i.e., an empty list of results).
+This way, no explicit check for null is needed by clients of the method.</p>
+
+<p>On the other hand, using null to indicate
+"there is no answer to this question" is probably appropriate.
+For example, <code>File.listFiles()</code> returns an empty list
+if given a directory containing no files, and returns null if the file
+is not a directory.</p>
+
+    ]]></Details>
+  </BugPattern>
+  <BugPattern type="EI_EXPOSE_REP" abbrev="EI" category="MALICIOUS_CODE" cweid="374">
+    <ShortDescription>May expose internal representation by returning reference to mutable object</ShortDescription>
+    <Details><![CDATA[
+
+  <p> Returning a reference to a mutable object value stored in one of the object's fields
+  exposes the internal representation of the object.&nbsp;
+   If instances
+   are accessed by untrusted code, and unchecked changes to
+   the mutable object would compromise security or other
+   important properties, you will need to do something different.
+  Returning a new copy of the object is better approach in many situations.</p>
+
+    ]]></Details>
+  </BugPattern>
+  <BugPattern type="SF_SWITCH_FALLTHROUGH" abbrev="SF" category="STYLE" cweid="484">
+    <ShortDescription>Switch statement found where one case falls through to the next case</ShortDescription>
+    <Details><![CDATA[
+
+  <p> This method contains a switch statement where one case branch will fall through to the next case.
+  Usually you need to end this case with a break or return.</p>
+
+    ]]></Details>
+  </BugPattern>
+  <BugPattern type="SE_TRANSIENT_FIELD_NOT_RESTORED" abbrev="Se" category="BAD_PRACTICE">
+    <ShortDescription>Transient field that isn&apos;t set by deserialization.</ShortDescription>
+    <Details><![CDATA[
+
+  <p> This class contains a field that is updated at multiple places in the class, thus it seems to be part of the state of the class. However, since the field is marked as transient and not set in readObject or readResolve, it will contain the default value in any
+deserialized instance of the class.
+</p>
+
+    ]]></Details>
+  </BugPattern>
+  <BugCode abbrev="Se">
+    <Description>Incorrect definition of Serializable class</Description>
+  </BugCode>
+  <BugCode abbrev="SF">
+    <Description>Switch case falls through</Description>
+  </BugCode>
+  <BugCode abbrev="EI">
+    <Description>Method returning array may expose internal representation</Description>
+  </BugCode>
+  <BugCode abbrev="PZLA">
+    <Description>Prefer zero length arrays to null to indicate no results</Description>
+  </BugCode>
+  <Errors errors="0" missingClasses="0"></Errors>
+  <FindBugsSummary timestamp="Tue, 15 Dec 2026 08:54:44 +0000" total_classes="20" referenced_classes="168" total_bugs="9" total_size="1795" num_packages="1" java_version="21.0.13.1" vm_version="21.0.13.1+2-1-24.04.1-Ubuntu" cpu_seconds="8.07" clock_seconds="2.25" peak_mbytes="265.24" alloc_mbytes="3420.00" gc_seconds="0.07" priority_3="4" priority_2="5">
+    <FileStats path="org/apache/commons/csv/CSVException.java" bugCount="0" size="5"/>
+    <FileStats path="org/apache/commons/csv/CSVFormat.java" bugCount="4" size="910" bugHash="4f20910dad00296585d6a13cdf29c42a"/>
+    <FileStats path="org/apache/commons/csv/CSVParser.java" bugCount="1" size="242" bugHash="6247bb6fa8281339adac092dadf9800f"/>
+    <FileStats path="org/apache/commons/csv/CSVPrinter.java" bugCount="1" size="150" bugHash="c376458e231d4aaa8a1251ca43238721"/>
+    <FileStats path="org/apache/commons/csv/CSVRecord.java" bugCount="3" size="79" bugHash="75f1a140f34665536a89f2be6a2bb3bc"/>
+    <FileStats path="org/apache/commons/csv/Constants.java" bugCount="0" size="28"/>
+    <FileStats path="org/apache/commons/csv/DuplicateHeaderMode.java" bugCount="0" size="14"/>
+    <FileStats path="org/apache/commons/csv/ExtendedBufferedReader.java" bugCount="0" size="97"/>
+    <FileStats path="org/apache/commons/csv/Lexer.java" bugCount="0" size="215"/>
+    <FileStats path="org/apache/commons/csv/QuoteMode.java" bugCount="0" size="18"/>
+    <FileStats path="org/apache/commons/csv/Token.java" bugCount="0" size="36"/>
+    <FileStats path="org/apache/commons/csv/package-info.java" bugCount="0" size="1"/>
+    <PackageStats package="org.apache.commons.csv" total_bugs="9" total_types="20" total_size="1795" priority_3="4" priority_2="5">
+      <ClassStats class="org.apache.commons.csv.CSVException" sourceFile="CSVException.java" interface="false" size="5" bugs="0"/>
+      <ClassStats class="org.apache.commons.csv.CSVFormat" sourceFile="CSVFormat.java" interface="false" size="667" bugs="3" priority_3="3"/>
+      <ClassStats class="org.apache.commons.csv.CSVFormat$1" sourceFile="CSVFormat.java" interface="false" size="4" bugs="0"/>
+      <ClassStats class="org.apache.commons.csv.CSVFormat$Builder" sourceFile="CSVFormat.java" interface="false" size="201" bugs="0"/>
+      <ClassStats class="org.apache.commons.csv.CSVFormat$Predefined" sourceFile="CSVFormat.java" interface="false" size="38" bugs="1" priority_2="1"/>
+      <ClassStats class="org.apache.commons.csv.CSVParser" sourceFile="CSVParser.java" interface="false" size="176" bugs="1" priority_2="1"/>
+      <ClassStats class="org.apache.commons.csv.CSVParser$1" sourceFile="CSVParser.java" interface="false" size="4" bugs="0"/>
+      <ClassStats class="org.apache.commons.csv.CSVParser$Builder" sourceFile="CSVParser.java" interface="false" size="25" bugs="0"/>
+      <ClassStats class="org.apache.commons.csv.CSVParser$CSVRecordIterator" sourceFile="CSVParser.java" interface="false" size="29" bugs="0"/>
+      <ClassStats class="org.apache.commons.csv.CSVParser$Headers" sourceFile="CSVParser.java" interface="false" size="8" bugs="0"/>
+      <ClassStats class="org.apache.commons.csv.CSVPrinter" sourceFile="CSVPrinter.java" interface="false" size="150" bugs="1" priority_2="1"/>
+      <ClassStats class="org.apache.commons.csv.CSVRecord" sourceFile="CSVRecord.java" interface="false" size="79" bugs="3" priority_3="1" priority_2="2"/>
+      <ClassStats class="org.apache.commons.csv.Constants" sourceFile="Constants.java" interface="false" size="28" bugs="0"/>
+      <ClassStats class="org.apache.commons.csv.DuplicateHeaderMode" sourceFile="DuplicateHeaderMode.java" interface="false" size="14" bugs="0"/>
+      <ClassStats class="org.apache.commons.csv.ExtendedBufferedReader" sourceFile="ExtendedBufferedReader.java" interface="false" size="97" bugs="0"/>
+      <ClassStats class="org.apache.commons.csv.Lexer" sourceFile="Lexer.java" interface="false" size="215" bugs="0"/>
+      <ClassStats class="org.apache.commons.csv.QuoteMode" sourceFile="QuoteMode.java" interface="false" size="18" bugs="0"/>
+      <ClassStats class="org.apache.commons.csv.Token" sourceFile="Token.java" interface="false" size="18" bugs="0"/>
+      <ClassStats class="org.apache.commons.csv.Token$Type" sourceFile="Token.java" interface="false" size="18" bugs="0"/>
+      <ClassStats class="org.apache.commons.csv.package-info" sourceFile="package-info.java" interface="true" size="1" bugs="0"/>
+    </PackageStats>
+    <FindBugsProfile>
+      <ClassProfile name="edu.umd.cs.findbugs.classfile.engine.ClassInfoAnalysisEngine" totalMilliseconds="294" invocations="1117" avgMicrosecondsPerInvocation="263" maxMicrosecondsPerInvocation="8918" standardDeviationMicrosecondsPerInvocation="612"/>
+      <ClassProfile name="edu.umd.cs.findbugs.detect.FieldItemSummary" totalMilliseconds="123" invocations="168" avgMicrosecondsPerInvocation="733" maxMicrosecondsPerInvocation="19900" standardDeviationMicrosecondsPerInvocation="2243"/>
+      <ClassProfile name="edu.umd.cs.findbugs.detect.FindNoSideEffectMethods" totalMilliseconds="84" invocations="168" avgMicrosecondsPerInvocation="505" maxMicrosecondsPerInvocation="9010" standardDeviationMicrosecondsPerInvocation="997"/>
+      <ClassProfile name="edu.umd.cs.findbugs.ba.npe.NullDerefAndRedundantComparisonFinder" totalMilliseconds="69" invocations="356" avgMicrosecondsPerInvocation="194" maxMicrosecondsPerInvocation="17984" standardDeviationMicrosecondsPerInvocation="978"/>
+      <ClassProfile name="edu.umd.cs.findbugs.classfile.engine.bcel.IsNullValueDataflowFactory" totalMilliseconds="60" invocations="359" avgMicrosecondsPerInvocation="168" maxMicrosecondsPerInvocation="2900" standardDeviationMicrosecondsPerInvocation="337"/>
+      <ClassProfile name="edu.umd.cs.findbugs.classfile.engine.ClassDataAnalysisEngine" totalMilliseconds="60" invocations="1124" avgMicrosecondsPerInvocation="53" maxMicrosecondsPerInvocation="2374" standardDeviationMicrosecondsPerInvocation="92"/>
+      <ClassProfile name="edu.umd.cs.findbugs.OpcodeStack$JumpInfoFactory" totalMilliseconds="58" invocations="734" avgMicrosecondsPerInvocation="80" maxMicrosecondsPerInvocation="2292" standardDeviationMicrosecondsPerInvocation="168"/>
+      <ClassProfile name="edu.umd.cs.findbugs.classfile.engine.bcel.JavaClassAnalysisEngine" totalMilliseconds="57" invocations="227" avgMicrosecondsPerInvocation="255" maxMicrosecondsPerInvocation="16631" standardDeviationMicrosecondsPerInvocation="1247"/>
+      <ClassProfile name="edu.umd.cs.findbugs.classfile.engine.bcel.ValueNumberDataflowFactory" totalMilliseconds="53" invocations="361" avgMicrosecondsPerInvocation="149" maxMicrosecondsPerInvocation="4420" standardDeviationMicrosecondsPerInvocation="400"/>
+      <ClassProfile name="edu.umd.cs.findbugs.classfile.engine.bcel.TypeDataflowFactory" totalMilliseconds="48" invocations="359" avgMicrosecondsPerInvocation="136" maxMicrosecondsPerInvocation="6251" standardDeviationMicrosecondsPerInvocation="380"/>
+      <ClassProfile name="edu.umd.cs.findbugs.classfile.engine.bcel.UnconditionalValueDerefDataflowFactory" totalMilliseconds="47" invocations="356" avgMicrosecondsPerInvocation="134" maxMicrosecondsPerInvocation="3120" standardDeviationMicrosecondsPerInvocation="291"/>
+      <ClassProfile name="edu.umd.cs.findbugs.detect.SharedVariableAtomicityDetector" totalMilliseconds="43" invocations="20" avgMicrosecondsPerInvocation="2157" maxMicrosecondsPerInvocation="36444" standardDeviationMicrosecondsPerInvocation="7913"/>
+      <ClassProfile name="edu.umd.cs.findbugs.classfile.engine.bcel.CFGFactory" totalMilliseconds="41" invocations="359" avgMicrosecondsPerInvocation="114" maxMicrosecondsPerInvocation="4153" standardDeviationMicrosecondsPerInvocation="248"/>
+      <ClassProfile name="edu.umd.cs.findbugs.detect.NoteDirectlyRelevantTypeQualifiers" totalMilliseconds="38" invocations="168" avgMicrosecondsPerInvocation="231" maxMicrosecondsPerInvocation="6869" standardDeviationMicrosecondsPerInvocation="611"/>
+      <ClassProfile name="edu.umd.cs.findbugs.classfile.engine.bcel.MethodGenFactory" totalMilliseconds="34" invocations="359" avgMicrosecondsPerInvocation="94" maxMicrosecondsPerInvocation="12247" standardDeviationMicrosecondsPerInvocation="659"/>
+      <ClassProfile name="edu.umd.cs.findbugs.util.TopologicalSort" totalMilliseconds="32" invocations="1062" avgMicrosecondsPerInvocation="30" maxMicrosecondsPerInvocation="944" standardDeviationMicrosecondsPerInvocation="65"/>
+      <ClassProfile name="edu.umd.cs.findbugs.detect.FindReturnRef" totalMilliseconds="30" invocations="20" avgMicrosecondsPerInvocation="1529" maxMicrosecondsPerInvocation="16284" standardDeviationMicrosecondsPerInvocation="3505"/>
+      <ClassProfile name="edu.umd.cs.findbugs.detect.FunctionsThatMightBeMistakenForProcedures" totalMilliseconds="30" invocations="168" avgMicrosecondsPerInvocation="179" maxMicrosecondsPerInvocation="2970" standardDeviationMicrosecondsPerInvocation="377"/>
+      <ClassProfile name="edu.umd.cs.findbugs.detect.FindRefComparison$SpecialTypeAnalysis" totalMilliseconds="26" invocations="240" avgMicrosecondsPerInvocation="109" maxMicrosecondsPerInvocation="1210" standardDeviationMicrosecondsPerInvocation="174"/>
+      <ClassProfile name="edu.umd.cs.findbugs.detect.FindPublicAttributes" totalMilliseconds="25" invocations="20" avgMicrosecondsPerInvocation="1284" maxMicrosecondsPerInvocation="21321" standardDeviationMicrosecondsPerInvocation="4602"/>
+      <ClassProfile name="edu.umd.cs.findbugs.detect.BuildObligationPolicyDatabase" totalMilliseconds="25" invocations="168" avgMicrosecondsPerInvocation="152" maxMicrosecondsPerInvocation="4833" standardDeviationMicrosecondsPerInvocation="420"/>
+      <ClassProfile name="edu.umd.cs.findbugs.detect.OverridingEqualsNotSymmetrical" totalMilliseconds="24" invocations="168" avgMicrosecondsPerInvocation="147" maxMicrosecondsPerInvocation="7628" standardDeviationMicrosecondsPerInvocation="607"/>
+      <ClassProfile name="edu.umd.cs.findbugs.ba.obl.ObligationAnalysis" totalMilliseconds="23" invocations="275" avgMicrosecondsPerInvocation="86" maxMicrosecondsPerInvocation="1473" standardDeviationMicrosecondsPerInvocation="171"/>
+      <ClassProfile name="edu.umd.cs.findbugs.detect.CalledMethods" totalMilliseconds="22" invocations="168" avgMicrosecondsPerInvocation="134" maxMicrosecondsPerInvocation="1519" standardDeviationMicrosecondsPerInvocation="254"/>
+      <ClassProfile name="edu.umd.cs.findbugs.classfile.engine.bcel.ValueRangeAnalysisFactory" totalMilliseconds="19" invocations="359" avgMicrosecondsPerInvocation="54" maxMicrosecondsPerInvocation="4437" standardDeviationMicrosecondsPerInvocation="288"/>
+      <ClassProfile name="edu.umd.cs.findbugs.detect.FindOpenStream" totalMilliseconds="17" invocations="20" avgMicrosecondsPerInvocation="856" maxMicrosecondsPerInvocation="8706" standardDeviationMicrosecondsPerInvocation="1928"/>
+      <ClassProfile name="edu.umd.cs.findbugs.detect.ReflectiveClasses" totalMilliseconds="15" invocations="168" avgMicrosecondsPerInvocation="93" maxMicrosecondsPerInvocation="896" standardDeviationMicrosecondsPerInvocation="171"/>
+      <ClassProfile name="edu.umd.cs.findbugs.detect.ResourceInMultipleThreadsDetector" totalMilliseconds="15" invocations="20" avgMicrosecondsPerInvocation="766" maxMicrosecondsPerInvocation="4300" standardDeviationMicrosecondsPerInvocation="1028"/>
+      <ClassProfile name="edu.umd.cs.findbugs.classfile.engine.bcel.ConstantDataflowFactory" totalMilliseconds="14" invocations="359" avgMicrosecondsPerInvocation="41" maxMicrosecondsPerInvocation="639" standardDeviationMicrosecondsPerInvocation="85"/>
+      <ClassProfile name="edu.umd.cs.findbugs.detect.BuildStringPassthruGraph" totalMilliseconds="14" invocations="168" avgMicrosecondsPerInvocation="84" maxMicrosecondsPerInvocation="1307" standardDeviationMicrosecondsPerInvocation="175"/>
+      <ClassProfile name="edu.umd.cs.findbugs.detect.EqualsOperandShouldHaveClassCompatibleWithThis" totalMilliseconds="13" invocations="168" avgMicrosecondsPerInvocation="77" maxMicrosecondsPerInvocation="1960" standardDeviationMicrosecondsPerInvocation="195"/>
+    </FindBugsProfile>
+  </FindBugsSummary>
+  <ClassFeatures></ClassFeatures>
+  <History></History>
+</BugCollection>

@@ -1,0 +1,11 @@
+# Maven: prevedene klase i jar-ovi
+target/
+
+# Logovi i veliki medjurezultati (ponovo se dobijaju pokretanjem skripti)
+*/rezultati/*.log
+unit_tests/rezultati/surefire-reports/
+jfr/rezultati/uzorci.txt
+
+# Jazzer: radni korpus; pronadjeni ulazi (crash-*) se CUVAJU u jazzer/rezultati/nalazi/
+.cifuzz-corpus/
+!jazzer/rezultati/nalazi/crash-*

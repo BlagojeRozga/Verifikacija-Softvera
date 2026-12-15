@@ -1,0 +1,18 @@
+GROUP,PACKAGE,CLASS,INSTRUCTION_MISSED,INSTRUCTION_COVERED,BRANCH_MISSED,BRANCH_COVERED,LINE_MISSED,LINE_COVERED,COMPLEXITY_MISSED,COMPLEXITY_COVERED,METHOD_MISSED,METHOD_COVERED
+Apache Commons CSV,org.apache.commons.csv,Constants,0,7,0,0,0,2,0,1,0,1
+Apache Commons CSV,org.apache.commons.csv,ExtendedBufferedReader,4,335,3,59,1,73,3,41,0,13
+Apache Commons CSV,org.apache.commons.csv,CSVParser.CSVRecordIterator,0,79,0,14,0,20,0,12,0,5
+Apache Commons CSV,org.apache.commons.csv,CSVRecord,0,274,0,32,0,47,0,40,0,24
+Apache Commons CSV,org.apache.commons.csv,CSVFormat.Builder,0,398,0,20,0,113,0,47,0,37
+Apache Commons CSV,org.apache.commons.csv,CSVException,0,6,0,0,0,2,0,1,0,1
+Apache Commons CSV,org.apache.commons.csv,Token,0,42,0,0,0,9,0,3,0,3
+Apache Commons CSV,org.apache.commons.csv,CSVParser.Headers,0,9,0,0,0,4,0,1,0,1
+Apache Commons CSV,org.apache.commons.csv,CSVParser,26,590,3,83,2,128,3,73,0,31
+Apache Commons CSV,org.apache.commons.csv,CSVParser.Builder,0,57,0,2,0,12,0,7,0,6
+Apache Commons CSV,org.apache.commons.csv,QuoteMode,0,33,0,0,0,6,0,1,0,1
+Apache Commons CSV,org.apache.commons.csv,DuplicateHeaderMode,0,21,0,0,0,4,0,1,0,1
+Apache Commons CSV,org.apache.commons.csv,CSVFormat.Predefined,0,98,0,0,0,17,0,3,0,3
+Apache Commons CSV,org.apache.commons.csv,Lexer,1,785,2,144,0,175,2,98,0,24
+Apache Commons CSV,org.apache.commons.csv,Token.Type,0,33,0,0,0,6,0,1,0,1
+Apache Commons CSV,org.apache.commons.csv,CSVFormat,21,2291,10,325,2,489,10,271,0,112
+Apache Commons CSV,org.apache.commons.csv,CSVPrinter,0,404,0,49,0,113,0,47,0,22

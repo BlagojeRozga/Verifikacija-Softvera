@@ -1,0 +1,67 @@
+Commit:   e14ef86d34211f9d1b9b6040c5f6dbafc93ba907
+Datum:    2026-12-15 08:56:43
+Java:     openjdk version "21.0.13.1" 2026-11-17
+Trajanje: 30s, ulaz: CSV-198/optd_por_public.csv
+
+--- Propusnost (iz opterecenja) ---
+Krugova: 138
+PARSIRANJE    7736 ms ukupno,   334656 zapisa/s
+ZAGLAVLJE     7683 ms ukupno,   336974 zapisa/s
+ISPIS        14741 ms ukupno,   175639 zapisa/s
+
+--- CPU: najtoplije metode (vrh steka), ukupno 2663 uzoraka ---
+  26.1%    694  java.lang.AbstractStringBuilder.ensureCapacityInternal(int)
+  21.4%    569  org.apache.commons.csv.Lexer.parseSimpleToken(Token, int)
+   8.3%    220  org.apache.commons.csv.Lexer.nextToken(Token)
+   6.9%    184  org.apache.commons.csv.CSVFormat.print(Object, CharSequence, Appendable, boolean)
+   6.6%    176  java.lang.StringUTF16.compress(byte[], int, int)
+   6.5%    172  java.util.Arrays.copyOf(Object[], int)
+   5.4%    145  org.apache.commons.csv.CSVParser.nextRecord()
+   4.5%    121  java.util.concurrent.locks.AbstractQueuedSynchronizer.signalNext(AbstractQueuedSynchronizer$Node)
+   4.5%    119  java.util.concurrent.locks.ReentrantLock$NonfairSync.initialTryLock()
+   4.4%    116  java.lang.String.substring(int, int)
+   1.9%     50  java.lang.String.<init>(StringBuilder)
+   1.1%     28  org.apache.commons.csv.CSVFormat.printWithQuotes(Object, CharSequence, Appendable, boolean)
+   0.5%     13  java.lang.String.checkIndex(int, int)
+   0.4%     11  java.util.ArrayList.clear()
+   0.3%      8  rs.matf.vs.CsvWorkload.parsiranje(String)
+
+--- CPU: prva Commons CSV metoda na steku (sa linijom) ---
+  24.9%    663  org.apache.commons.csv.Lexer.parseSimpleToken(Token, int) linija 430
+  21.4%    569  org.apache.commons.csv.Lexer.parseSimpleToken(Token, int) linija 432
+   8.7%    231  org.apache.commons.csv.CSVParser.addRecordValue(boolean) linija 569
+   7.7%    206  org.apache.commons.csv.Lexer.nextToken(Token) linija 303
+   6.9%    184  org.apache.commons.csv.CSVFormat.print(Object, CharSequence, Appendable, boolean) linija 2219
+   4.8%    127  org.apache.commons.csv.CSVParser.addRecordValue(boolean) linija 573
+   4.4%    118  org.apache.commons.csv.CSVPrinter.print(Object) linija 203
+   4.4%    116  org.apache.commons.csv.CSVFormat.printWithQuotes(Object, CharSequence, Appendable, boolean) linija 2476
+   4.3%    114  org.apache.commons.csv.CSVPrinter.print(Object) linija 207
+   3.6%     96  org.apache.commons.csv.CSVParser.nextRecord() linija 895
+   2.0%     54  org.apache.commons.csv.CSVRecord.toList() linija 332
+   1.3%     35  org.apache.commons.csv.CSVParser.nextRecord() linija 892
+   1.2%     31  org.apache.commons.csv.Token.reset() linija 64
+   0.9%     24  org.apache.commons.csv.CSVFormat.printWithQuotes(Object, CharSequence, Appendable, boolean) linija 2443
+   0.8%     20  org.apache.commons.csv.CSVFormat.printWithQuotes(Object, CharSequence, Appendable, boolean) linija 2455
+
+--- Alokacije po tipu (procena iz tezinskih uzoraka) ---
+ 11271.0 MB   42.1%  byte[]
+  8697.3 MB   32.5%  java.lang.String
+  2969.0 MB   11.1%  char[]
+  1476.2 MB    5.5%  java.lang.String[]
+  1277.2 MB    4.8%  java.lang.Object[]
+   305.9 MB    1.1%  java.util.stream.ReferencePipeline$Head
+   266.0 MB    1.0%  org.apache.commons.csv.CSVRecord
+   124.9 MB    0.5%  java.util.ArrayList
+
+--- GC ---
+148 sakupljanja, ukupno pauza 150.8 ms
+
+--- Zakljucavanje (contention) ---
+jdk.ThreadPark         0 dogadjaja
+jdk.JavaMonitorEnter   0 dogadjaja
+
+--- A/B: CSVPrinter (lock po vrednosti) vs CSVFormat.printRecord ---
+Zapisa: 18761, krugova: 10 (najbolji krug)
+A  CSVPrinter.printRecord           77 ms
+B  CSVFormat.printRecord            51 ms
+A/B = 1.49x, izlaz identican: true

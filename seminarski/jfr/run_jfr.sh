@@ -10,15 +10,16 @@
 #
 # Snimak (rezultati/csv.jfr) se otvara i u JDK Mission Control (JMC) za graficki prikaz.
 #
-# Upotreba:  ./run_jfr.sh [putanja_do_commons-csv] [sekundi]
-# Primer:    ./run_jfr.sh ~/commons-csv 30
+# Upotreba:  ./run_jfr.sh [putanja_do_commons-csv (podrazumevano ../commons-csv)] [sekundi]
+# Primer:    ./run_jfr.sh ../commons-csv 30
 #
 set -euo pipefail
 
 readonly OCEKIVANI_COMMIT="e14ef86d34211f9d1b9b6040c5f6dbafc93ba907"
-readonly PROJEKAT="${1:-$HOME/commons-csv}"
 readonly SEKUNDI="${2:-30}"
 readonly DIR="$(cd "$(dirname "$0")" && pwd)"
+# podrazumevano: git submodul commons-csv u korenu repozitorijuma
+readonly PROJEKAT="${1:-$(cd "$DIR/.." && pwd)/commons-csv}"
 readonly IZLAZ="$DIR/rezultati"
 readonly ULAZ="$PROJEKAT/src/test/resources/org/apache/commons/csv/CSV-198/optd_por_public.csv"
 readonly SNIMAK="$IZLAZ/csv.jfr"
@@ -31,7 +32,7 @@ unset JAVA_TOOL_OPTIONS _JAVA_OPTIONS || true
 for alat in java jfr mvn; do
     command -v "$alat" >/dev/null || greska "$alat nije instaliran (potreban JDK 17+ i Maven)"
 done
-[[ -d "$PROJEKAT/.git" ]] || greska "$PROJEKAT nije git repozitorijum"
+git -C "$PROJEKAT" rev-parse --git-dir >/dev/null 2>&1 || greska "$PROJEKAT nije git repozitorijum (git submodule update --init?)"
 commit="$(git -C "$PROJEKAT" rev-parse HEAD)"
 [[ "$commit" == "$OCEKIVANI_COMMIT" ]] || greska "pogresan commit $commit"
 [[ "$SEKUNDI" =~ ^[0-9]+$ ]] || greska "broj sekundi mora biti ceo broj"
