@@ -1,9 +1,0 @@
-M V EI: org.apache.commons.csv.CSVRecord.values() may expose internal representation by returning CSVRecord.values  At CSVRecord.java:[line 367]
-M V EI: org.apache.commons.csv.CSVRecord.getParser() may expose internal representation by returning CSVRecord.parser  At CSVRecord.java:[line 193]
-L B Se: The field org.apache.commons.csv.CSVRecord.parser is transient but isn't set by deserialization  In CSVRecord.java
-M V EI: org.apache.commons.csv.CSVFormat$Predefined.getFormat() may expose internal representation by returning CSVFormat$Predefined.format  At CSVFormat.java:[line 1008]
-L D PZLA: Should org.apache.commons.csv.CSVFormat.toStringArray(Object[]) return a zero length array rather than null?  At CSVFormat.java:[line 1513]
-L D PZLA: Should org.apache.commons.csv.CSVFormat.getHeader() return a zero length array rather than null?  At CSVFormat.java:[line 1855]
-L D PZLA: Should org.apache.commons.csv.CSVFormat.getHeaderComments() return a zero length array rather than null?  At CSVFormat.java:[line 1892]
-M D SF: Switch statement found in org.apache.commons.csv.CSVPrinter.printComment(String) where one case falls through to the next case  At CSVPrinter.java:[lines 248-252]
-M V EI: org.apache.commons.csv.CSVParser.iterator() may expose internal representation by returning CSVParser.csvRecordIterator  At CSVParser.java:[line 874]

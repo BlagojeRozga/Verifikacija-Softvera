@@ -1,7 +1,0 @@
---- SE_TRANSIENT_FIELD_NOT_RESTORED (CSVRecord.parser)
-PRE   get("grad") = Beograd, toMap() = {ime=Ana, grad=Beograd}, getParser() = postoji
-POSLE get(1)      = Beograd, toMap() = {}, getParser() = null, isMapped("grad") = false
-POSLE get("grad") -> IllegalStateException: No header mapping was specified, the record values can't be accessed by name
---- EI_EXPOSE_REP (CSVRecord.values())
-PRE   zapis = [a, b, c]
-POSLE zapis = [IZMENJENO, b, c]  (get(0) = IZMENJENO)

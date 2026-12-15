@@ -1,7 +1,0 @@
-Commit: e14ef86d34211f9d1b9b6040c5f6dbafc93ba907
-Datum:  2026-12-15 08:56:57
-Trajanje po testu: 60s
-
-  parserNePucaNaProizvoljnomUlazu        izvrsenja: 1824915    bez nalaza
-  zapisPaCitanjeDajeIsto                 izvrsenja: 2342538    bez nalaza
-  zapisPaCitanjeSaProizvoljnimFormatom   izvrsenja: 2067904    bez nalaza
