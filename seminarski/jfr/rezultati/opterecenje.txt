@@ -1,0 +1,6 @@
+Ulaz: /home/user/Verifikacija-Softvera/seminarski/commons-csv/src/test/resources/org/apache/commons/csv/CSV-198/optd_por_public.csv (8.5 MB), trajanje: 30 s
+Krugova: 138
+PARSIRANJE    7736 ms ukupno,   334656 zapisa/s
+ZAGLAVLJE     7683 ms ukupno,   336974 zapisa/s
+ISPIS        14741 ms ukupno,   175639 zapisa/s
+ponor=2268383280

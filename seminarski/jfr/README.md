@@ -21,7 +21,7 @@ Zatim se u krug izvršavaju tri faze:
 ## Pokretanje
 
 ```bash
-./run_jfr.sh ~/commons-csv 30
+./run_jfr.sh ../commons-csv 30   # iz foldera jfr/; prvi argument je putanja do submodula
 ```
 
 Skripta proveri commit, izgradi i instalira Commons CSV, izgradi opterecenje i snimi

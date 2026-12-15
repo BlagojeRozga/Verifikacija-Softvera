@@ -9,7 +9,7 @@ da je greška potvrđena. Zato se svaki nalaz **trijažira**.
 ## Pokretanje
 
 ```bash
-./run_spotbugs.sh ~/commons-csv
+./run_spotbugs.sh                # koristi submodul ../commons-csv
 ```
 
 Skripta pokreće dve analize i dve provere izvršavanjem. Rezultati su u `rezultati/`:

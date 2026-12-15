@@ -6,7 +6,8 @@ i čuva rezultate u folderu `rezultati/`.
 
 ## Pokretanje
 
-    ./run_tests.sh ~/commons-csv
+    ./run_tests.sh          # koristi submodul ../commons-csv
+    ./run_coverage.sh       # JaCoCo: pre i posle nasih testova
 
 ## Šta skripta radi
 

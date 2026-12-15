@@ -10,20 +10,21 @@
 #
 # Kod projekta se NE menja.
 #
-# Upotreba:  ./run_spotbugs.sh [putanja_do_commons-csv]
+# Upotreba:  ./run_spotbugs.sh [putanja_do_commons-csv (podrazumevano ../commons-csv)]
 #
 set -euo pipefail
 
 readonly OCEKIVANI_COMMIT="e14ef86d34211f9d1b9b6040c5f6dbafc93ba907"
-readonly PROJEKAT="${1:-$HOME/commons-csv}"
 readonly DIR="$(cd "$(dirname "$0")" && pwd)"
+# podrazumevano: git submodul commons-csv u korenu repozitorijuma
+readonly PROJEKAT="${1:-$(cd "$DIR/.." && pwd)/commons-csv}"
 readonly IZLAZ="$DIR/rezultati"
 
 greska() { echo "GRESKA: $*" >&2; exit 1; }
 unset JAVA_TOOL_OPTIONS _JAVA_OPTIONS || true
 
 for alat in java mvn git; do command -v "$alat" >/dev/null || greska "$alat nije instaliran"; done
-[[ -d "$PROJEKAT/.git" ]] || greska "$PROJEKAT nije git repozitorijum"
+git -C "$PROJEKAT" rev-parse --git-dir >/dev/null 2>&1 || greska "$PROJEKAT nije git repozitorijum (git submodule update --init?)"
 commit="$(git -C "$PROJEKAT" rev-parse HEAD)"
 [[ "$commit" == "$OCEKIVANI_COMMIT" ]] || greska "pogresan commit $commit"
 mkdir -p "$IZLAZ"

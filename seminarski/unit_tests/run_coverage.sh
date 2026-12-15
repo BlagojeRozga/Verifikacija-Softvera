@@ -5,13 +5,14 @@
 #   2) "posle": postojeci testovi + nasi novi testovi iz foldera tests/
 # Rezultati: rezultati/jacoco_pre/, rezultati/jacoco_posle/, rezultati/pokrivenost.txt
 #
-# Upotreba:  ./run_coverage.sh [putanja_do_commons-csv] [folder_za_rezultate]
+# Upotreba:  ./run_coverage.sh [putanja_do_commons-csv (podrazumevano ../commons-csv)] [folder_za_rezultate]
 #
 set -euo pipefail
 
 readonly OCEKIVANI_COMMIT="e14ef86d34211f9d1b9b6040c5f6dbafc93ba907"
-readonly PROJEKAT="${1:-$HOME/commons-csv}"
 readonly SKRIPTA_DIR="$(cd "$(dirname "$0")" && pwd)"
+# podrazumevano: git submodul commons-csv u korenu repozitorijuma
+readonly PROJEKAT="${1:-$(cd "$SKRIPTA_DIR/.." && pwd)/commons-csv}"
 readonly IZLAZ="${2:-$SKRIPTA_DIR/rezultati}"
 readonly NOVI_TESTOVI="$SKRIPTA_DIR/tests"
 readonly CILJ_TESTOVI="$PROJEKAT/src/test/java"
@@ -19,7 +20,7 @@ readonly CILJ_TESTOVI="$PROJEKAT/src/test/java"
 greska() { echo "GRESKA: $*" >&2; exit 1; }
 
 command -v mvn >/dev/null || greska "mvn nije instaliran"
-[[ -d "$PROJEKAT/.git" ]] || greska "$PROJEKAT nije git repozitorijum"
+git -C "$PROJEKAT" rev-parse --git-dir >/dev/null 2>&1 || greska "$PROJEKAT nije git repozitorijum (git submodule update --init?)"
 commit="$(git -C "$PROJEKAT" rev-parse HEAD)"
 [[ "$commit" == "$OCEKIVANI_COMMIT" ]] || greska "pogresan commit $commit"
 [[ -z "$(git -C "$PROJEKAT" status --porcelain)" ]] || greska "projekat ima lokalne izmene (git status)"
